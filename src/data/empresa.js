@@ -71,5 +71,8 @@ export const empresa = {
       alt: "Foto de Rafael Lange",
       descricao: "Responsável por liderar a área técnica, definir a arquitetura dos sistemas, impulsionar a inovação e garantir a qualidade e segurança de soluções."
 },
-  ]
+  ],
+  fachada: {
+    foto: "/images/empresaNexus.jpeg"
+  }
 };
