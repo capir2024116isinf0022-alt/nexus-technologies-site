@@ -8,14 +8,20 @@ import { empresa } from '../data/empresa.js';
 	titulo="Fale Conosco" 
 	descricao={`Entre em contato com a ${empresa.nome}.`}
 >
+
 	<section class="secao">
+		<div class="grid-contato">
+		</div>
+
 		<div class="container">
+		
+
 			<div>
 				<img
 					src={empresa.fachada.foto}
 					alt="fachada da empresa"
 					width="450"
-					style="with: 100%; object-fit: cover; display: block; border: 2px solid #d2a6e9; border-radius: 10px; margin-bottom: 1.5rem;"
+					style="with: 100%; object-fit: cover; display: block; border: 1px solid #6509B5; border-radius: 10px; margin-bottom: 1.5rem;"
 				/>
 			</div>
 			<div class="cabecalho-secao">
